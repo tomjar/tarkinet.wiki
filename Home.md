@@ -10,11 +10,12 @@
          - Npgsql.dll
          - Npgsql.pdb
          - Npgsql.xml
-    - 3: ensure that these files are located in C:\xampp\php\ext if these files are not already here check 
-this location C:\Program Files (x86)\PostgreSQL\Npgsql\bin
+    - 3: ensure that these files are located in C:\xampp\php\ext if these files are not already here check this location C:\Program Files (x86)\PostgreSQL\Npgsql\bin
     - 4: download my current repository and place in C:/"htdocs" folder if using XAMPP. 
+- 5: create a database called "BillsAndPayment" 
+    - create a new user role "billsandpayment_admin" with password "postgres"
 
-- 5: run this create script in PostgreSQL
+- 6: run this create scripts in PostgreSQL
 
 ### add this table Company
 
