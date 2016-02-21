@@ -9,25 +9,57 @@ Welcome to the tarkinet wiki!
 - download my current repository and place inside the "www" folder if using the preconfigured Apache server privided by Stack Builder or place in "htdocs" folder if using XAMPP(XAMPP must be configured to communicate with PostgreSQL).
     run this create script in PostgreSQL
 
-   DROP TABLE public."Company";
-   CREATE TABLE public."Company"
-   (
-   "CompanyID" integer NOT NULL DEFAULT nextval('"Company_CompanyID_seq"'::regclass),
-   "CompanyName" text,
-   "CompanyDescription" text,
-   "CompanyAddress" text,
-   "CompanyPhone" text,
-   "CompanyCity" text,
-   "CompanyState" text,
-   "CompanyZipCode" text,
-   "CreatedBy" text,
-   "CreatedDate" date,
-   CONSTRAINT "Company_pkey" PRIMARY KEY ("CompanyID")
-    )
-    WITH (
-    OIDS=FALSE
-    );
-    ALTER TABLE public."Company"
-    OWNER TO billsandpayment_admin;
+- add this table Company
+
+`  -- Table: public."Company"`
+
+`-- DROP TABLE public."Company";`
+
+`CREATE TABLE public."Company"`
+`(`
+  `"CompanyID" integer NOT NULL DEFAULT nextval('"Company_CompanyID_seq"'::regclass),`
+  `"CompanyName" text,`
+  `"CompanyDescription" text,`
+  `"CompanyAddress" text,`
+  `"CompanyPhone" text,`
+  `"CompanyCity" text,`
+  `"CompanyState" text,`
+  `"CompanyZipCode" text,`
+  `"CreatedBy" text,`
+  `"CreatedDate" date,`
+  `CONSTRAINT "Company_pkey" PRIMARY KEY ("CompanyID")`
+`)`
+`WITH (`
+  `OIDS=FALSE`
+`);`
+`ALTER TABLE public."Company"`
+  `OWNER TO billsandpayment_admin;`
+
+- add this table for Bill
+
+`-- Table: public."Bill"`
+
+`-- DROP TABLE public."Bill";`
+
+`CREATE TABLE public."Bill"`
+`(`
+  `"BillID" integer NOT NULL DEFAULT nextval('"Bill_BillID_seq"'::regclass),`
+  `"BillName" text,`
+  `"BillCost" money,`
+  `"BillDueDate" date,`
+  `"IsBillAutoPayment" boolean,`
+  `"CreatedDate" date,`
+  `"CreatedBy" text,`
+  `"CompanyID" integer,`
+  `"IsBillPayed" boolean,`
+  `"BillPayedDate" date,`
+  `CONSTRAINT "Bill_pkey" PRIMARY KEY ("BillID")`
+`)`
+`WITH (`
+  `OIDS=FALSE`
+`);`
+`ALTER TABLE public."Bill"`
+  `OWNER TO billsandpayment_admin;`
+
 
 
