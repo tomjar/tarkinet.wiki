@@ -61,5 +61,10 @@ Welcome to the tarkinet wiki!
 `ALTER TABLE public."Bill"`
   `OWNER TO billsandpayment_admin;`
 
+- After you have completed setup
+    - simply navigate to 
+         - http://localhost:8080/tarkinet/index.php/bills or
+         - http://localhost:8080/tarkinet/index.php/bills
+
 
 
