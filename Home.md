@@ -3,6 +3,7 @@ Welcome to the tarkinet wiki!
 - Codeignitor http://www.codeigniter.com/
 - PostgreSQL 9.1 http://www.enterprisedb.com/products-services-training/pgdownload
     - A preconfigured Apache server setup for PostgreSQL can be downloaded using the Stack Builder included with the PostgreSQL download. I was having trouble getting PostgreSQL to work using XAMPP.
+         - if you insist on using XAMPP there is this guide i found not sure if it works http://w3guy.com/integrate-postgresql-database-xampp-windows/
 - jQuery http://jquery.com/
 
 ##Running my PHP project
