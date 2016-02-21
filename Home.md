@@ -1,21 +1,25 @@
-Welcome to the tarkinet wiki!
+# Welcome to the tarkinet wiki!
 - What this PHP website uses
 - Codeignitor http://www.codeigniter.com/
 - PostgreSQL 9.1 http://www.enterprisedb.com/products-services-training/pgdownload
-    - A preconfigured Apache server setup for PostgreSQL can be downloaded using the Stack Builder included with the PostgreSQL download. I was having trouble getting PostgreSQL to work using XAMPP.
-         - if you insist on using XAMPP there is this guide i found not sure if it works http://w3guy.com/integrate-postgresql-database-xampp-windows/
-- jQuery http://jquery.com/
+
 
 ##Running my PHP project
-- download my current repository and place inside the "www" folder if using the preconfigured Apache server privided by Stack Builder or place in "htdocs" folder if using XAMPP(XAMPP must be configured to communicate with PostgreSQL).
-    run this create script in PostgreSQL
+    - 1: uncomment the line in your php.ini ;extension=php_pgsql.dll
+    - 2: acquire these three files(Note: these were acquired when installing PostgreSQL using the Stack Builder app)
+         - Npgsql.dll
+         - Npgsql.pdb
+         - Npgsql.xml
+    - 3: ensure that these files are located in C:\xampp\php\ext if these files are not already here check 
+this location C:\Program Files (x86)\PostgreSQL\Npgsql\bin
+    - 4: download my current repository and place in C:/"htdocs" folder if using XAMPP. 
 
-- add this table Company
+- 5: run this create script in PostgreSQL
+
+### add this table Company
 
 `  -- Table: public."Company"`
-
 `-- DROP TABLE public."Company";`
-
 `CREATE TABLE public."Company"`
 `(`
   `"CompanyID" integer NOT NULL DEFAULT nextval('"Company_CompanyID_seq"'::regclass),`
@@ -36,12 +40,10 @@ Welcome to the tarkinet wiki!
 `ALTER TABLE public."Company"`
   `OWNER TO billsandpayment_admin;`
 
-- add this table for Bill
+### add this table for Bill
 
 `-- Table: public."Bill"`
-
 `-- DROP TABLE public."Bill";`
-
 `CREATE TABLE public."Bill"`
 `(`
   `"BillID" integer NOT NULL DEFAULT nextval('"Bill_BillID_seq"'::regclass),`
