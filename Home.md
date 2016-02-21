@@ -5,4 +5,31 @@ Welcome to the tarkinet wiki!
     - A preconfigured Apache server setup for PostgreSQL can be downloaded using the Stack Builder included with the PostgreSQL download. I was having trouble getting PostgreSQL to work using XAMPP.
 - jQuery http://jquery.com/
 
+##Running my PHP project
+- download my current repository and place inside the "www" folder if using the preconfigured Apache server privided by Stack Builder or place in "htdocs" folder if using XAMPP(XAMPP must be configured to communicate with PostgreSQL).
+    - run this create script in PostgreSQL
+        - -- Table: public."Company"
+
+-- DROP TABLE public."Company";
+
+CREATE TABLE public."Company"
+(
+  "CompanyID" integer NOT NULL DEFAULT nextval('"Company_CompanyID_seq"'::regclass),
+  "CompanyName" text,
+  "CompanyDescription" text,
+  "CompanyAddress" text,
+  "CompanyPhone" text,
+  "CompanyCity" text,
+  "CompanyState" text,
+  "CompanyZipCode" text,
+  "CreatedBy" text,
+  "CreatedDate" date,
+  CONSTRAINT "Company_pkey" PRIMARY KEY ("CompanyID")
+)
+WITH (
+  OIDS=FALSE
+);
+ALTER TABLE public."Company"
+  OWNER TO billsandpayment_admin;
+
 
