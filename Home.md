@@ -64,7 +64,7 @@ Welcome to the tarkinet wiki!
 - After you have completed setup
     - simply navigate to 
          - http://localhost:8080/tarkinet/index.php/bills or
-         - http://localhost:8080/tarkinet/index.php/bills
+         - http://localhost:8080/tarkinet/index.php/companies
 
 
 
